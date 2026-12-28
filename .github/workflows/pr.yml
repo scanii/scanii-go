@@ -105,7 +105,7 @@ jobs:
           go-version: ${{ matrix.go }}
           cache: false # nothing to cache: the SDK has no dependencies
       - name: Setup scanii-cli
-        uses: scanii/setup-cli-action@cac27c2ec1ff8056480b54a7d3207cf023783e20 # v1.0.3
+        uses: scanii/setup-cli-action@763c580f0437e73bd4d5792709fb03d972e99a4b # v1.0.4
       - name: make test/e2e
         if: runner.os != 'Windows'
         run: make test/e2e
