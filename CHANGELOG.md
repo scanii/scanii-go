@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Changed
+
+- CI now tests setup-go's `oldstable` and `stable`, the two Go releases the Go team supports, so it
+  follows each new Go release without a workflow edit. Lint runs the newest patch of the Go series
+  `tools/go.mod` names.
+
 ## [2.5.0] — Requires Go 1.26
 
 ### Changed
