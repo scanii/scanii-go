@@ -131,11 +131,12 @@ make lint        # gofmt, go vet, staticcheck, govulncheck, gosec and the licens
 Test credentials: key `key`, secret `secret`, endpoint `http://localhost:4000`.
 
 Pull requests must pass three checks, the same targets: `lint` (`make lint`), `test` (`make test/ci`)
-and `test/e2e` (`make test/e2e`), with `test` and `test/e2e` on Linux, macOS and Windows with Go 1.26
-and 1.27. `make audit` runs lint and test/ci together, and `make help` lists the targets. The analysis
-tools are pinned in `tools/go.mod` (a module of its own) and run with `go tool`, so nothing needs
-installing. `make lint` needs Go 1.27.3 or newer for the tools; the SDK itself supports Go 1.26 and
-newer.
+and `test/e2e` (`make test/e2e`), with `test` and `test/e2e` on Linux, macOS and Windows with the two
+Go releases the Go team supports (setup-go's `oldstable` and `stable`). `make audit` runs lint and
+test/ci together, and `make help` lists the targets. The analysis tools are pinned in `tools/go.mod`
+(a module of its own) and run with `go tool`, so nothing needs installing. `make lint` needs the Go
+version `tools/go.mod` names, from the newest Go series; the SDK itself supports the Go version in
+`go.mod` and newer.
 
 ## Migration from `github.com/uvasoftware/scanii-go`
 
