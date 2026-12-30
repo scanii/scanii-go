@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [2.5.1] — 2026-12-30
+
 ### Changed
 
 - CI now tests setup-go's `oldstable` and `stable`, the two Go releases the Go team supports, so it
