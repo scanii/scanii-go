@@ -174,3 +174,5 @@ See [https://scanii.github.io/openapi/v22/](https://scanii.github.io/openapi/v22
 ## License
 
 Apache 2.0 — see [LICENSE](LICENSE).
+
+<!-- throwaway: testing the changelog check -->
